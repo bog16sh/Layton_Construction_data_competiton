@@ -1,5 +1,7 @@
 # Layton Safety 360
 
+**Winner of the Layton Construction Data Analytics Competition.**
+
 Custom, browser-based competition MVP built from the validated analytical tables.
 
 ## Run locally
